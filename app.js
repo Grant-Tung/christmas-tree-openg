@@ -767,7 +767,7 @@ let music = null;
 let elapsed = 0;
 let paused = false;
 let portrait = false;
-let cursorHidden = true;
+let cursorHidden = false;
 let lastFrame = 0;
 let hudDirty = true;
 let fullscreen = false;
@@ -894,7 +894,6 @@ function boot() {
   try {
     const canvas = $('tree');
     renderer = new Renderer(canvas);
-    document.body.style.cursor = 'none';
     bindControls();
     resizeCanvas();
     drawFrame();
